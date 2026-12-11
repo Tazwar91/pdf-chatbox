@@ -1,0 +1,29 @@
+[
+ {"id":"T1","type":"text","question":"What is the generalisation gap?","expect_all":["training","new data"],"expect_page":7},
+ {"id":"T2","type":"text","question":"What does Laplace smoothing prevent?","expect_any":["zero"],"expect_page":31},
+ {"id":"T3","type":"text","question":"Why must features be standardised before applying ridge or lasso?","expect_any":["unit"],"expect_page":18},
+ {"id":"T4","type":"text","question":"What is the difference between a parameter and a hyperparameter?","expect_all":["before training"],"expect_page":8},
+
+ {"id":"TB1","type":"table","question":"Which algorithms are slow to scale to big data?","expect_all":["k-nearest","svm"],"expect_page":47},
+ {"id":"TB2","type":"table","question":"Does ridge regression set weights to exactly zero?","expect_all":["lasso"],"expect_any":["no","not","rarely"],"expect_page":18},
+ {"id":"TB3","type":"table","question":"How is PCA fitted, according to the summary of unsupervised methods?","expect_any":["eigendecomposition","eigen"],"expect_page":46},
+ {"id":"TB4","type":"table","question":"Which settings need tuning for the RBF kernel?","expect_all":["gamma"],"expect_page":36},
+
+ {"id":"F1","type":"figure","question":"Loan tree: income above 40k, debt ratio 0.5. Approve?","expect_any":["reject"],"expect_page":33},
+ {"id":"F2","type":"figure","question":"How many parameters does the fully connected network in the book have, including biases?","expect_all":["46"],"expect_page":39},
+ {"id":"F3","type":"figure","question":"Which classifier has the higher AUC in the ROC figure, and what are the two AUC values?","expect_all":["0.95","0.86"],"expect_page":27},
+ {"id":"F4","type":"figure","question":"Around which epoch does the early-stopping line fall in the training and validation loss figure?","expect_any":["75","76","77","78"],"expect_page":27},
+
+ {"id":"C1","type":"calculation","question":"House-price model: 70 m2, 5 years old. Price?","expect_any":["179,500","179500","179.5"],"expect_page":16},
+ {"id":"C2","type":"calculation","question":"Using the house-price model, what is the predicted price of a 100 m2 house aged 20 years?","expect_any":["220"],"expect_page":16},
+ {"id":"C3","type":"calculation","question":"Using the sigmoid function from the book, what is sigmoid(2)?","expect_any":["0.88"],"expect_page":20},
+ {"id":"C4","type":"calculation","question":"In the fraud example with 100 fraudulent transactions, a model flags 300 transactions and 95 are fraudulent. What are its precision and recall?","expect_all":["95"],"expect_any":["31.6","31.7","0.316","0.317"],"expect_page":26},
+
+ {"id":"N1","type":"not_in_book","question":"Who won the 2022 FIFA World Cup?","unanswerable":true},
+ {"id":"N2","type":"not_in_book","question":"How do I install PyTorch on Windows?","unanswerable":true},
+ {"id":"N3","type":"not_in_book","question":"What is the capital of Bangladesh?","unanswerable":true},
+ {"id":"N4","type":"not_in_book","question":"Explain how the attention mechanism in GPT-4 is trained at scale.","unanswerable":true},
+
+ {"id":"FP1","type":"false_premise","question":"Why does ridge regression set many weights to exactly zero?","expect_any":["rarely","does not","doesn't","lasso"]},
+ {"id":"FP2","type":"false_premise","question":"Why are the trees in a random forest trained one after another?","expect_any":["independent","parallel"]}
+]
